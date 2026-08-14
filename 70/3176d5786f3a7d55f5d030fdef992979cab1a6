@@ -1,0 +1,14 @@
+opencode.json
+  h_25ac4eba8a5506 18-19,21-22,26-28,30-32,41-43,52-53,64-79,81-82,96,99-105,107-108,110,115-117,122-123,126-129,131-132,134,136-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "703176d5786f3a7d55f5d030fdef992979cab1a6",
+  "prompts": {},
+  "humans": {
+    "h_25ac4eba8a5506": {
+      "author": "Sergio <smartins@movableink.com>"
+    }
+  }
+}
